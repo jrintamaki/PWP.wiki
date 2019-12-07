@@ -141,6 +141,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+![alternative text](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/jrintamaki/PWP/master/diagrammi.pu)
 
 
 ## API uses
