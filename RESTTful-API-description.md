@@ -186,6 +186,10 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 :pencil2: *Write here your text*
 
+The Frolf Tracker API targets two types of clients:
+1. A mobile/web app used by individual players to keep track of their own (and their friends') progress. The mobile or web app client uses basic functionalities of the API, such as adding round scores and getting statistics of the individual player.
+2. A tournament or league website, where people can go to see scores of an ongoing tournament. The API provides scoring by hole so live tracking of scores is possible. The tournament/league client will aggregate scores posted by individual players with the mobile app.
+
 
 
 ## Related work
