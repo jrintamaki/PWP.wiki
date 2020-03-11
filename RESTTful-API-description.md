@@ -233,12 +233,16 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 :pencil2: *Write here your text*
 
+MySportsFeeds is a sport result and statistics tracking service for NFL, MLB, NBA and NHL, which offers a RESTful API to get information about scoreboards, schedules, league standings and player injuries etc. in XML, JSON and CSV formats. For example, a sports result Android app which shows statistics for leagues, teams and players could be a client for this app.
+
+Another similar API is Kyykkä Data Api (https://github.com/hyvonhan/Kyykka-Data-API). It is used to track statistics for Kyykkä game.
+
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Related work, Main concepts and relations|Tomi Lehto|6h| 
 |||| 
 |||| 
 |||| 
