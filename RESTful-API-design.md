@@ -117,11 +117,16 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Score collection      |/api/scores/              |Collection of all scores  |
+|Score item            |/api/scores/{score_id}/   |A single score            |
+|Player collection     |/api/players/             |Collection of all players |
+|Player item           |/api/players/{player_id}/ |A single player in the    |
+|Course collection     |/api/courses/             |Collection of all courses |
+|Course item           |/api/courses/{course_id}/ |A single course           |
 
 
 :pencil2: *Draw here your state machine diagram*
+
 
 
 
