@@ -144,6 +144,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+The API allows users to store their Frisbeegolf scores. Each score record contains number of throws, player and course. Each player has a name. Each course has a name, par value and number of holes. Users can also check all scores of a player, or all scores achieved at a certain course.
+
 ![alternative text](http://www.plantuml.com/plantuml/proxy?cache=no&src=https://raw.githubusercontent.com/jrintamaki/PWP/master/diagrammi.pu)
 
 
