@@ -112,7 +112,6 @@ Player
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|not null||unique|primary key| 
 |name|string|not null|||| 
 |scores|Score[]||List of the player's scores||Score.player| 
@@ -121,7 +120,6 @@ Score
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|not null||unique|primary key| 
 |throws|integer|not null|Total strokes on the round||| 
 |player_id|integer|not null|id of the Player who played this score||foreign key| 
@@ -133,7 +131,6 @@ Course
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|integer|not null||unique|primary key| 
 |name|string|not null|||| 
 |num_holes|integer|>0, not null|number of holes in this course|default = 18|| 
