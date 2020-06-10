@@ -5,5 +5,4 @@
 |Author 1 name|    Julius Rintamäki     |                 
 |Author 2 name|    Tomi Lehto     |                
 |Author 3 name|    Ville Karsikko    |                   
-|Author 4 name|         |                               
 |Evaluation mode |      |                   
