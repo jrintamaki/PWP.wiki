@@ -138,6 +138,7 @@ Course
 |scores|Score[]||All scores played on this course||Score.course| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+![](https://github.com/jrintamaki/PWP/blob/master/db_diagram.png)
 
 ## Database implementation
 ---
@@ -270,7 +271,7 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|All of DL2|Ville Karsikko|10h| 
 |||| 
 |||| 
 |||| 
