@@ -245,7 +245,7 @@ Another similar API is Kyykkä Data Api (https://github.com/hyvonhan/Kyykka-Data
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Related work, Main concepts and relations|Tomi Lehto|6h| 
-|||| 
+|API uses, Overview etc.|Ville Karsikko|6h| 
 |||| 
 |||| 
 |||| 
