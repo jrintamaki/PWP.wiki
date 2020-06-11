@@ -124,6 +124,7 @@ Score
 |throws|integer|not null|Total strokes on the round||| 
 |player_id|integer|not null|id of the Player who played this score||foreign key| 
 |course_id|integer|not null|id of the Course where this score was played||foreign key|
+|date|Date|not null|Date of this score|||
 |player|Player||Player who played this score||Player.scores| 
 |course|Course||Course where this score was played||Course.scores|
 
