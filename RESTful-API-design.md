@@ -251,7 +251,7 @@ You can get a maximum of 13.5 points in this section:
 
 :pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
 
-
+[Link to hypermedia API documentation (Apiary)](https://frolftracker.docs.apiary.io/#)
 
 ## REST conformance
 
@@ -300,13 +300,18 @@ You can get a maximum of 8 points in this section:
 
 
 :pencil2: *Write here your text*
+Frolf-tracker API has 6 different resources (Player, Player collection, Score, Score collection, Course and Course collection), which are all addressable by their own URI, so our API follows the addressability principle.
 
+The API has uniform interface, because we use the HTTP uniform interface methods for their designed purpose. GET is used to get information about a resource, PUT is used to change the state of resource (i.e. edit a resource), POST is used to add a new resource, and DELETE is used to remove a resource.
 
+Our API is also stateless. Every request is handled in complete isolation, e.g. GET method always returns the same data.
+
+The API also follows the connectedness principle, as resource representations contains link to other resources, and there are no "dead ends" in the API state diagram. Our links also include the relation between resources.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|RESTful API design|Tomi Lehto|30h| 
 |||| 
 |||| 
 |||| 
