@@ -272,7 +272,7 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|All of DL2|Ville Karsikko|10h| 
+|Database design and implementation|Ville Karsikko|20h| 
 |||| 
 |||| 
 |||| 
