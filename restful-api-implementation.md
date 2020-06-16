@@ -75,8 +75,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 :pencil2: *Write here your text*
+|         | **GET**|**PUT**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:------:|:--------:|
+|Score collection|x*||x|| 
+|Score item|x|x||x|  
+|Player collection|x||x||  
+|Player item|x|x||x| 
+|Course collection|x||x||  
+|Course item|x|x||x|  
 
-
+*Score collection can be accessed in its entirety or filtered by player and/or course.
 
 ## Resources implementation
 <details>
