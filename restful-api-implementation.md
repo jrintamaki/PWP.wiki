@@ -209,7 +209,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |API implementation|Ville Karsikko|20h| 
-|||| 
+|API implementation and testing|Tomi Lehto|20h| 
 |||| 
 |||| 
 |||| 
