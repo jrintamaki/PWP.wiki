@@ -311,7 +311,7 @@ The API also follows the connectedness principle, as resource representations co
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|RESTful API design|Tomi Lehto|30h| 
+|RESTful API design|Tomi Lehto|35h| 
 |RESTful API design|Ville Karsikko|10h| 
 |||| 
 |||| 
