@@ -93,7 +93,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: *Write here your description*
 
-The Frolf Tracker will let frolf (or disc golf if you are a tryhard) players track their round scores for both casual play and competition. The API lets users add new round scores, competitions, courses and players. The user can also look at scores for each course, hole, competition or player and also get additional information like par scores and averages for each of these.
+The Frolf Tracker will let frolf (or disc golf if you're a tryhard) players track their round scores for both casual play and competition. The API lets users add new round scores, courses and players. The user can also look at scores for each course, hole or player and also get additional information like par scores.
 Any user can add their own name to the database and start keeping track of their scores and adding new courses is also open to all users.
 
 ## Main concepts and relations
@@ -190,7 +190,7 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 The Frolf Tracker API targets two types of clients:
 1. A mobile/web app used by individual players to keep track of their own (and their friends') progress. The mobile or web app client uses basic functionalities of the API, such as adding round scores and getting statistics of the individual player.
-2. A tournament or league website, where people can go to see scores of an ongoing tournament. The tournament/league client will aggregate scores posted by individual players with the mobile app.
+2. A tournament or league website, where people can go to see scores of an ongoing tournament. The tournament/league client will aggregate scores posted by players with the mobile app.
 
 
 
