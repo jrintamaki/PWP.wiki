@@ -77,7 +77,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 :pencil2: *Write here your text*
+API and backend:
+The API could provide more options for filtering. For example, getting all rounds played on a certain date on a certain course so that this filtering wouldn't need to be done client side. Adding a resource for a competition/tournament would probably be the most sensible way to implement this. Leagues could also be supported. Some kind of ranking system would also be a good feature for this kind of project.
 
+Client: 
 
 
 ## Lessons learnt
