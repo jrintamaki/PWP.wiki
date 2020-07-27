@@ -274,7 +274,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Client implementation|Ville Karsikko|2h| 
 |||| 
 |||| 
 |||| 
