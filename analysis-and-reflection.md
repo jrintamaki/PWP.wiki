@@ -230,10 +230,8 @@ This section should not contain anything. Just be sure that meeting notes and re
 :pencil2: *You do not need to write anything here. Just be sure that your meeting notes and resource allocation are up to date*
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+| **Student**|**Project work total hours**|
+|:----------:|:--------------------------:|
+|Julius Rintamäki|| 
+|Tomi Lehto|| 
+|Ville Karsikko|| 
