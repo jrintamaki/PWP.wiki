@@ -124,6 +124,7 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+If we would start a similar project again after completing this one, we would pay more attention to management of the project and its different parts. We would work on the design and code in a more iterative and test-driven way. In this project, the API implementation was very waterfall-y: there was a lot of unpolished code before the basic functionality was tested. Setting clearer milestones and starting from a minimum viable product would be more productive in terms of getting the API up and running quicker and making more extensive testing easier.
 
 
 ## Comments about the project
@@ -163,6 +164,10 @@ Comment where you encountered the main difficulties while doing your project wor
 
 :pencil2: *Write here your text*
 
+For most of us (i.e. Ville and Tomi), the most challenging (and interesting) part of the project was conforming to web development tools and practices since most of our work has been in embedded software. 
+
+Another issue for us was starting the project too late. We completed most of the studies/exercises of this course last summer but most of the project work was done this summer, a year later. Working on the project would have certainly been easier if we had worked on the project in parallel with the exercises as intended.
+
 
 
 ## Comments about the course
@@ -200,6 +205,12 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+The summer implementation of this course was very well done. The Lovelace exercises were just difficult enough to make you think a bit but not so difficult that you'd have to attend an exercise class or ask for help constantly.
+
+Course information on the Lovelace pages could be better organized and up to date. For example, the summer course's Lovelace page ("Information for online students") says that all work should be completed by 7.5.2020. The exercises themselves were fine in this regard though. 
+Improvement suggestion: in the tutorials section, there could be a suggestion to use Windows subsystem for Linux if a student is using Windows since nowadays there's no need to torture oneself with the Windows command line.
+
 
 # Project management
 ---
