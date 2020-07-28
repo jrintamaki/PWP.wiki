@@ -211,6 +211,8 @@ The summer implementation of this course was very well done. The Lovelace exerci
 Course information on the Lovelace pages could be better organized and up to date. For example, the summer course's Lovelace page ("Information for online students") says that all work should be completed by 7.5.2020. The exercises themselves were fine in this regard though. 
 Improvement suggestion: in the tutorials section, there could be a suggestion to use Windows subsystem for Linux if a student is using Windows since nowadays there's no need to torture oneself with the Windows command line.
 
+The general workflow of the course should not be changed: it's good that students can choose to either work independently and deliver a final project or conform to the deadlines and get advice throughout the project.
+
 
 # Project management
 ---
