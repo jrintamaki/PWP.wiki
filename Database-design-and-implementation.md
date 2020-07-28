@@ -273,7 +273,5 @@ In this section you can get a maximum of 3.5 points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Database design and implementation|Ville Karsikko|20h| 
-|||| 
-|||| 
-|||| 
-|||| 
+|TODO|Tomi Lehto|TODO| 
+|TODO|Julius Rintamäki|TODO| 
