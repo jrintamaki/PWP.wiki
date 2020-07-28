@@ -276,6 +276,3 @@ Draw the screen workflow of your client (which are the possible screens that you
 |:------: |:----------:|:----------------:|
 |Client implementation|Ville Karsikko|2h| 
 |TODO|Julius Rintamäki|TODO| 
-|||| 
-|||| 
-|||| 
