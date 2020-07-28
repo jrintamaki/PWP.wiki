@@ -254,4 +254,4 @@ This section should not contain anything. Just be sure that meeting notes and re
 |:----------:|:--------------------------:|
 |Julius Rintamäki|| 
 |Tomi Lehto|| 
-|Ville Karsikko|| 
+|Ville Karsikko|62| 
