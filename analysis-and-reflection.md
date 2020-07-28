@@ -253,5 +253,5 @@ This section should not contain anything. Just be sure that meeting notes and re
 | **Student**|**Project work total hours**|
 |:----------:|:--------------------------:|
 |Julius Rintamäki|| 
-|Tomi Lehto|| 
+|Tomi Lehto|65| 
 |Ville Karsikko|62| 
