@@ -116,9 +116,9 @@ You can get a maximum of 2.0 points in this section:
 ---
 
 
+Client is command line program that has simple text based UI. 
 
-:pencil2: *Write here your text*
-
+![Use case diagram](https://raw.githubusercontent.com/wiki/jrintamaki/PWP/uploads/UCD.png)
 
 
 ## Client design
@@ -156,7 +156,7 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+![GUI](https://raw.githubusercontent.com/wiki/jrintamaki/PWP/uploads/GUI.png)
 
 ### Screen workflow
 
@@ -193,8 +193,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Add your diagrams here*
 
+![flow](https://raw.githubusercontent.com/wiki/jrintamaki/PWP/uploads/flow.png)
 ## Client implementation
 
 ---
@@ -268,11 +268,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 </details>
 
 ---
-
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
-
+![Gif1](https://raw.githubusercontent.com/wiki/jrintamaki/PWP/uploads/add_n_add.gif)
+![Gif2](https://raw.githubusercontent.com/wiki/jrintamaki/PWP/uploads/Edit_delete.gif)
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client implementation|Ville Karsikko|2h| 
-|TODO|Julius Rintamäki|TODO| 
+|Client implementation / Documentation|Julius Rintamäki|40| 
