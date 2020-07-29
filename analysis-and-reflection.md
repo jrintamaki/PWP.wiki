@@ -252,6 +252,6 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 | **Student**|**Project work total hours**|
 |:----------:|:--------------------------:|
-|Julius Rintamäki|| 
+|Julius Rintamäki|63| 
 |Tomi Lehto|65| 
 |Ville Karsikko|62| 
