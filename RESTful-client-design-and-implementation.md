@@ -3,8 +3,8 @@
 
 :bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 5** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
 
-NOTE: The instructions on this wiki page state that a GUI _must_ be implemented. However, instructions in lovelace say "Implement a GUI _or a command line tool_."
-We consider the lovelace instructions to be more up to date and trump those on this wiki. Thus, no GUI was implemented, only command line interface. -ville
+NOTE: The instructions on this wiki page state that a GUI _must_ be implemented. However, instructions in Lovelace say "Implement a GUI _or a command line tool_."
+We consider the Lovelace instructions to be more up to date and trump those on this wiki. Thus, no GUI was implemented, only command line interface. -ville
 
 ---
 <details>
