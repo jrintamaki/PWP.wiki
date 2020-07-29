@@ -314,4 +314,4 @@ The API also follows the connectedness principle, as resource representations co
 |:------: |:----------:|:----------------:|
 |RESTful API design|Tomi Lehto|35h| 
 |RESTful API design|Ville Karsikko|10h| 
-|RESTful API design|Julius Rintamäki|TODO|
+|RESTful API design|Julius Rintamäki|5h|
