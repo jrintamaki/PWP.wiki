@@ -84,7 +84,7 @@ The API could provide more options for filtering. For example, getting all round
 
 Client: 
 
-TODO
+Current client is MVP that only gives features that user needs for usage. So more features for usage could be added. Filtering support would be useful for client if filtering would be added to backend, also all other features that are added to backend need support in client.
 
 
 ## Lessons learnt
