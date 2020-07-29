@@ -210,4 +210,4 @@ In this section you can get a maximum of <strong>14</strong> points:
 |:------: |:----------:|:----------------:|
 |API implementation|Ville Karsikko|20h| 
 |API implementation and testing|Tomi Lehto|20h| 
-|TODO|Julius Rintamäki|TODO| 
+|API implementation and testing|Julius Rintamäki|5h| 
