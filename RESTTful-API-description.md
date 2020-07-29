@@ -246,4 +246,4 @@ Another similar API is Kyykkä Data Api (https://github.com/hyvonhan/Kyykka-Data
 |:------: |:----------:|:----------------:|
 |Related work, Main concepts and relations|Tomi Lehto|10h| 
 |API uses, Overview etc.|Ville Karsikko|10h| 
-|TODO|Julius Rintamäki|TODO| 
+|Competition espionage / research |Julius Rintamäki|5h| 
