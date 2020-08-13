@@ -116,7 +116,9 @@ You can get a maximum of 2.0 points in this section:
 ---
 
 
-Client is command line program that has simple text based UI. 
+Client is command line program that has simple text based UI made with curses. Client can be used to view, add, modify and delete scores from the server. Client is made to be simple and fast to use, so user can add their scores every time after a new round.
+
+Client gets all of it's information from the API. 
 
 ![Use case diagram](https://raw.githubusercontent.com/wiki/jrintamaki/PWP/uploads/UCD.png)
 
